@@ -1,14 +1,43 @@
-<h1 align="left" style="font-family:'Courier New'">👋 ¡Bienvenid@ a mi repositorio Github 😎</h1>
+<h1 align="center">Hola, soy Francisco Martínez 👋</h1>
 
-<p style="color: #90ee90;font-family:'Courier New">¿Quien soy?</p>
-<p  style="font-family:'Courier New'">
-¡Hola, soy Francisco Martínez! 👋 Soy ingeniero de sistemas apasionado por la tecnología 🚀, siempre buscando aprender y evolucionar en este fascinante mundo 🌐. Aunque mi trabajo principal es la administración de sistemas informáticos 🖥️, también me encanta programar 💻. Soy fanático de la ciencia ficción y la fantasía 📚✨. En mi tiempo libre, disfruto de actividades al aire libre como el remo, el senderismo y correr 🚣‍♂️🏞️🏃‍♂️. ¡Encantado de conectar contigo y compartir este viaje tecnológico! 🚀
+<p align="center"><b>Ingeniero de sistemas · Programador por afición · Curioso por naturaleza</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge" alt="Windows">
+  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge" alt="Microsoft 365">
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" alt="PowerShell">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
 </p>
-<p style="color: #90ee90;font-family:'Courier New">¿Que puedes encontrar aqui?</p>
-<p  style="font-family:'Courier New'">
-Si te das una vuelta por mi repositorio de GitHub encontrarás proyectos desarrollados para mi uso personal y profesional que también podrían ser útiles para la comunidad. 🎉🔧 ¿Te interesa la automatización de tareas de administración de sistemas? He creado varios scripts en Python y PowerShell que hacen exactamente eso. 🖥️🐍 Aunque no todos mis repositorios son públicos (algunos secretos deben mantenerse 😜), te invito a echarles un vistazo. 👀🔍</p>
-<p  style="font-family:'Courier New'">
-Podria destacar <a href="https://github.com/fmartineze/Unialert">UNIALERT</a> 🌟. Este proyecto recopila informes de estado de las tareas de copias de seguridad y genera un informe diario con todas las tareas y su historial. 📈📅 Aunque actualmente lo tengo en producción, puede que esté un poco verde para su distribución y poco a poco lo voy depurando y añadiendo funcionalidades.</p>
-<p  style="font-family:'Courier New'">
-Te invito a curiosear lo que tengo disponible. Quizás encuentres esa solución que estabas buscando y que te hará la vida más fácil. ¡Nos vemos por ahí! 😎👋
+
+---
+
+## Sobre mí
+
+Me apasiona la tecnología y siempre estoy buscando aprender y evolucionar en este mundo que no para de moverse. Mi trabajo principal es la administración de sistemas, pero también me encanta programar: si algo puedo automatizarlo, probablemente acabe haciéndolo.
+
+## Lo que me mueve
+
+| | |
+|---|---|
+| **Sistemas** | Que todo funcione, y entender por qué cuando no lo hace |
+| **Automatización** | Convertir tareas repetitivas en scripts |
+| **Programación** | Crear las herramientas que me hacen falta |
+| **Seguridad** | Proteger lo que administro |
+
+## Qué encontrarás aquí
+
+Proyectos nacidos de necesidades reales, personales y profesionales, que quizá también te sirvan. No todo es público (algunos secretos deben seguir siéndolo 😉), pero estás invitado a curiosear.
+
+## Fuera del teclado
+
+Ciencia ficción y fantasía, remo, senderismo y correr.
+
+---
+
+<p align="center">
+  <a href="http://www.pcpractico.es"><b>pcpractico.es</b></a><br>
+  <i>¡Nos vemos por ahí!</i>
 </p>
