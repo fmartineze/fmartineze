@@ -16,20 +16,38 @@
 
 ## Sobre mí
 
-Me apasiona la tecnología y siempre estoy buscando aprender y evolucionar en este mundo que no para de moverse. Mi trabajo principal es la administración de sistemas, pero también me encanta programar: si algo puedo automatizarlo, probablemente acabe haciéndolo.
+Soy ingeniero de sistemas y me apasiona la tecnología. Siempre estoy buscando aprender y evolucionar en este mundo que no para de moverse, y disfruto tanto desmontando un problema para entenderlo como construyendo la herramienta que lo resuelve.
 
-## Lo que me mueve
+Mi trabajo principal es la administración de sistemas informáticos, pero también me encanta programar. Las dos cosas se alimentan: en el día a día aparecen necesidades concretas y, al teclado, se convierten en scripts, utilidades y aplicaciones. Si algo tengo que hacerlo tres veces, probablemente la cuarta ya esté automatizada.
 
-| | |
+## En qué ando metido
+
+| Área | De qué va |
 |---|---|
-| **Sistemas** | Que todo funcione, y entender por qué cuando no lo hace |
-| **Automatización** | Convertir tareas repetitivas en scripts |
-| **Programación** | Crear las herramientas que me hacen falta |
-| **Seguridad** | Proteger lo que administro |
+| **Sistemas y puestos de trabajo** | Entornos Windows: instalación, migración y mantenimiento de equipos |
+| **Nube y colaboración** | Administración de Microsoft 365: buzones, OneDrive y usuarios |
+| **Redes** | Routers MikroTik, VPN y acceso remoto |
+| **Seguridad** | Auditoría de equipos, gestión de contraseñas y buenas prácticas |
+| **Copias de seguridad** | Porque los datos solo se echan de menos cuando faltan |
+| **Automatización** | Menos clics repetidos y más tiempo para lo interesante |
+
+## Caja de herramientas
+
+- **Para automatizar:** PowerShell, Python y algún que otro Batch
+- **Para construir aplicaciones:** Rust, TypeScript, React y Tauri
+- **Para administrar:** Windows, Microsoft 365 y RouterOS
+- **Para cacharrear:** homelab, software libre y cualquier cosa con documentación por leer
+
+## Cómo me gusta hacer las cosas
+
+- **Útiles antes que vistosas:** cada proyecto nace de una necesidad real
+- **Sencillas de usar:** si hace falta un manual enorme, algo se puede mejorar
+- **Respetuosas con los datos:** la privacidad y la seguridad no son un añadido
+- **En mejora continua:** publicar, usar, corregir y volver a empezar
 
 ## Qué encontrarás aquí
 
-Proyectos nacidos de necesidades reales, personales y profesionales, que quizá también te sirvan. No todo es público (algunos secretos deben seguir siéndolo 😉), pero estás invitado a curiosear.
+Proyectos desarrollados para mi uso personal y profesional que quizá también te sean útiles. Hay aplicaciones de escritorio, utilidades para administradores y algún experimento por puro gusto. No todo es público (algunos secretos deben seguir siéndolo 😉), pero estás invitado a curiosear: puede que encuentres esa solución que estabas buscando.
 
 ## Fuera del teclado
 
