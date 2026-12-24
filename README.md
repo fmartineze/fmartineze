@@ -47,7 +47,7 @@ Mi trabajo principal es la administración de sistemas informáticos, pero tambi
 
 ## Qué encontrarás aquí
 
-Proyectos desarrollados para mi uso personal y profesional que quizá también te sean útiles. Hay aplicaciones de escritorio, utilidades para administradores y algún experimento por puro gusto. No todo es público (algunos secretos deben seguir siéndolo 😉), pero estás invitado a curiosear: puede que encuentres esa solución que estabas buscando.
+Tengo [algunos repositorios públicos](https://github.com/fmartineze?tab=repositories&type=public) con proyectos desarrollados para mi uso personal y profesional que quizá también te sean útiles. Hay aplicaciones de escritorio, utilidades para administradores y algún experimento por puro gusto. No todo es público (algunos secretos deben seguir siéndolo 😉), pero estás invitado a curiosear: puede que encuentres esa solución que estabas buscando.
 
 ## Fuera del teclado
 
